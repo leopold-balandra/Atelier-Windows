@@ -1,6 +1,6 @@
 # Atelier Pré-alpha 0.1
 
-Assistant IA local pour Windows x64. Version expérimentale destinée aux premiers testeurs. Ce dépôt sert uniquement à distribuer l’application.
+Assistant IA local pour Windows x64. Version expérimentale destinée aux premiers testeurs. 
 
 ## Installation
 
